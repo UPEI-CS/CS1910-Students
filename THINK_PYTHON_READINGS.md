@@ -4,6 +4,9 @@
 <https://allendowney.github.io/ThinkPython/>. Every chapter page has a button that opens the chapter
 as a notebook in Google Colab, so you can run the examples as you read.
 
+Most of what is listed here is already in the [CS1910 Reader](book/README.md), our course text,
+rearranged into the order we teach it. Use this page if you want to read *Think Python* itself.
+
 This page lists, for each CS1910 topic, the sections of *Think Python* that go with it. Read them
 alongside the lecture and the class workbook for the topic. Where *Think Python* skips something
 we cover, the topic says so and points you to the workbook or lecture that does.
