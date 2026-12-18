@@ -7,24 +7,26 @@ reading is here.
 
 | Folder | What it is |
 |---|---|
-| `book/` | The interactive textbook — one chapter per topic, in reading order. Start at [`book/README.md`](book/README.md). |
-| `lectures/` | Lecture slides and the workbook notebooks used in class |
+| [`THINK_PYTHON_READINGS.md`](THINK_PYTHON_READINGS.md) | The reading list: which sections of the textbook go with each topic |
+| `lectures/` | Lecture slides, in-class handouts, and the workbook notebooks used in class |
 | `labs/` | Lab notebooks |
+| `practice/` | Practice workbooks to do on your own, one per topic |
 | `homework/` | Homework assignments |
-| `case_study/` | End-of-term case studies |
+| `case_study/` | Case studies, done in groups |
 
 Folders are numbered in teaching order: `01-Course-Orientation`, `02-Computational-Thinking`,
-and so on. The same numbers line up across `lectures/`, `labs/`, and `book/`, so topic 08 is
-`08-Functions` in all three.
+and so on. The same numbers line up across `lectures/`, `labs/`, `practice/` and `homework/`,
+so topic 08 is `08-Functions` in each of them.
+
+## Textbook
+
+The textbook is *Think Python* (3rd edition) by Allen B. Downey, free to read online at
+<https://allendowney.github.io/ThinkPython/>. [`THINK_PYTHON_READINGS.md`](THINK_PYTHON_READINGS.md)
+lists the sections to read for each topic, and says where to look for anything the book doesn't cover.
 
 ## Working with the notebooks
 
 You do not need to install anything. Open any `.ipynb` in Google Colab and it will run.
-
-**Book chapters:** run the first code cell — the setup cell — before anything else. It draws
-that chapter's figures and turns on "show me every result" mode, which the examples rely on.
-Cells marked **▶ Interactive** wait for you to type something, so *Run All* skips them.
-Cells that show a mistake on purpose are labelled as such.
 
 **Getting your own copy:** in Colab, *File → Save a copy in Drive* before you start working,
 or your changes will not be kept.
